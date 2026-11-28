@@ -13,7 +13,7 @@ hl.monitor({
 -- Primary monitor conf
 hl.monitor({
     output   = "HDMI-A-1",
-    mode     = "preferred",
+    mode     = "highrr",
     position = "auto-right",
     scale    = 1,
 })
