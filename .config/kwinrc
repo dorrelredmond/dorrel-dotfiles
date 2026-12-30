@@ -59,6 +59,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][31f4c24f-db62-41de-8dea-0e8ff1d97dbd][0928331f-ac69-4fd6-869f-0b18eca7719f]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][31f4c24f-db62-41de-8dea-0e8ff1d97dbd][48fd9c75-f7fb-491a-9985-79e36cd15d87]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -75,7 +79,19 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][31f4c24f-db62-41de-8dea-0e8ff1d97dbd][8b16dc74-1d1f-4d43-adb6-9ab52062dcc9]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][31f4c24f-db62-41de-8dea-0e8ff1d97dbd][cedf3817-17a2-4b5b-a975-70df3fff4b10]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][4534faed-fcc8-494e-8ebe-d55f2f9a8936][0928331f-ac69-4fd6-869f-0b18eca7719f]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][4534faed-fcc8-494e-8ebe-d55f2f9a8936][8b16dc74-1d1f-4d43-adb6-9ab52062dcc9]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -163,6 +179,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][9c8284e7-497e-48ef-b576-c1f9b0ffefbe][0928331f-ac69-4fd6-869f-0b18eca7719f]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][9c8284e7-497e-48ef-b576-c1f9b0ffefbe][48fd9c75-f7fb-491a-9985-79e36cd15d87]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -179,7 +199,19 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][9c8284e7-497e-48ef-b576-c1f9b0ffefbe][8b16dc74-1d1f-4d43-adb6-9ab52062dcc9]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][9c8284e7-497e-48ef-b576-c1f9b0ffefbe][cedf3817-17a2-4b5b-a975-70df3fff4b10]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][9e1ac9af-0f0e-4a4f-8044-d6a1b822d738][0928331f-ac69-4fd6-869f-0b18eca7719f]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][9e1ac9af-0f0e-4a4f-8044-d6a1b822d738][8b16dc74-1d1f-4d43-adb6-9ab52062dcc9]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -223,6 +255,14 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][d5d0945d-33ac-40b4-90da-25f90c51ab82][0928331f-ac69-4fd6-869f-0b18eca7719f]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][d5d0945d-33ac-40b4-90da-25f90c51ab82][8b16dc74-1d1f-4d43-adb6-9ab52062dcc9]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][ed872a53-315c-4778-89e9-adf87afd2cb1][48fd9c75-f7fb-491a-9985-79e36cd15d87]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
@@ -240,7 +280,7 @@ PerOutputVirtualDesktops=true
 Scale=1
 
 [org.kde.kdecoration2]
-BorderSize=None
+BorderSize=Normal
 BorderSizeAuto=false
-ButtonsOnLeft=MSE
+ButtonsOnLeft=MS
 ButtonsOnRight=HIAX
